@@ -1,0 +1,338 @@
+# Goooch Theme Translation Template
+# Copyright (C) 2024 Goooch
+# This file is distributed under the same license as the Goooch package.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Goooch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://goooch.com\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: functions.php
+msgid "Primary Menu"
+msgstr ""
+
+msgid "Footer Menu"
+msgstr ""
+
+msgid "Secondary Menu"
+msgstr ""
+
+msgid "Primary Sidebar"
+msgstr ""
+
+msgid "Footer Widget Area"
+msgstr ""
+
+#: header.php
+msgid "Toggle navigation"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Log In"
+msgstr ""
+
+#: footer.php
+msgid "Company"
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Follow Us"
+msgstr ""
+
+msgid "Help Center"
+msgstr ""
+
+msgid "Contact Us"
+msgstr ""
+
+msgid "FAQ"
+msgstr ""
+
+msgid "Facebook"
+msgstr ""
+
+msgid "Twitter"
+msgstr ""
+
+msgid "LinkedIn"
+msgstr ""
+
+msgid "YouTube"
+msgstr ""
+
+msgid "Copyright &copy; %d %s. All rights reserved."
+msgstr ""
+
+#: index.php
+msgid "Up-to date AI Tool Professional, Advanced & Free"
+msgstr ""
+
+msgid "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
+msgstr ""
+
+msgid "Professional & Advanced features"
+msgstr ""
+
+msgid "Secure cloud storage"
+msgstr ""
+
+msgid "24/7 customer support"
+msgstr ""
+
+msgid "Try free"
+msgstr ""
+
+msgid "Learn More"
+msgstr ""
+
+msgid "Our Products"
+msgstr ""
+
+msgid "Why Choose Us"
+msgstr ""
+
+msgid "Security First"
+msgstr ""
+
+msgid "Your data is encrypted and secured with enterprise-grade security protocols."
+msgstr ""
+
+msgid "Lightning Fast"
+msgstr ""
+
+msgid "Optimized performance ensures quick processing and instant results every time."
+msgstr ""
+
+msgid "24/7 Support"
+msgstr ""
+
+msgid "Our dedicated support team is always ready to help you with any questions."
+msgstr ""
+
+msgid "Experience"
+msgstr ""
+
+msgid "Software Downloads"
+msgstr ""
+
+msgid "Active Users"
+msgstr ""
+
+msgid "What Our Users Say"
+msgstr ""
+
+msgid "Jessica"
+msgstr ""
+
+msgid "5-year veteran"
+msgstr ""
+
+msgid "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
+msgstr ""
+
+msgid "Lilian"
+msgstr ""
+
+msgid "Cooper"
+msgstr ""
+
+msgid "Product FAQs"
+msgstr ""
+
+msgid "PDFelement"
+msgstr ""
+
+msgid "Best software PDF Edition in 2024"
+msgstr ""
+
+msgid "Tip 1: 7 Days to Here to do PDF"
+msgstr ""
+
+msgid "Tip 2: 6 Ways to Here to do PDF"
+msgstr ""
+
+msgid "How to Recover from a PDF to Increasing in times"
+msgstr ""
+
+msgid "Top 5 to Try How to Reduce PDF Devices"
+msgstr ""
+
+msgid "WeiSeen"
+msgstr ""
+
+msgid "WeiSeen provides comprehensive solutions for device management and monitoring."
+msgstr ""
+
+msgid "Virtual GPS"
+msgstr ""
+
+msgid "Virtual GPS allows you to simulate location and test location-based applications."
+msgstr ""
+
+msgid "Recover Everything: Photos&Data"
+msgstr ""
+
+msgid "Recover your deleted files and data from your devices with ease."
+msgstr ""
+
+msgid "All in One & One for All"
+msgstr ""
+
+msgid "Unlock all of your creative management with a one-time solution."
+msgstr ""
+
+msgid "Product Center"
+msgstr ""
+
+#: page.php
+msgid "Edit %s"
+msgstr ""
+
+msgid "Pages:"
+msgstr ""
+
+msgid "Published on %s"
+msgstr ""
+
+#: single.php
+msgid "Posted on %s"
+msgstr ""
+
+msgid "by %s"
+msgstr ""
+
+msgid "Categories:"
+msgstr ""
+
+msgid "Tags:"
+msgstr ""
+
+msgid "Previous Post"
+msgstr ""
+
+msgid "Next Post"
+msgstr ""
+
+msgid "Read More"
+msgstr ""
+
+#: archive.php
+msgid "No posts found."
+msgstr ""
+
+#: search.php
+msgid "Search Results for: %s"
+msgstr ""
+
+msgid "No results found for your search."
+msgstr ""
+
+msgid "Try searching again"
+msgstr ""
+
+#: searchform.php
+msgid "Search..."
+msgstr ""
+
+msgid "Search for:"
+msgstr ""
+
+#: 404.php
+msgid "Page Not Found"
+msgstr ""
+
+msgid "The page you are looking for might have been removed or is temporarily unavailable."
+msgstr ""
+
+msgid "Go to Homepage"
+msgstr ""
+
+msgid "Go Back"
+msgstr ""
+
+msgid "What can we help you find?"
+msgstr ""
+
+#: comments.php
+msgid "One comment"
+msgstr ""
+
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Older Comments"
+msgstr ""
+
+msgid "Newer Comments"
+msgstr ""
+
+msgid "Comments are closed."
+msgstr ""
+
+msgid "Leave a Reply"
+msgstr ""
+
+msgid "Post Comment"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+#: functions.php (Post types)
+msgid "News"
+msgstr ""
+
+msgid "News post type"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Support post type"
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid "Product post type"
+msgstr ""
+
+msgid "FAQ Category"
+msgstr ""
+
+msgid "User Guard"
+msgstr ""
+
+msgid "News Category"
+msgstr ""
+
+msgid "Page navigation"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""

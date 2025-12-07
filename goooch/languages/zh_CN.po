@@ -1,0 +1,329 @@
+# Goooch Theme Chinese Simplified Translation
+# Copyright (C) 2024 Goooch
+# This file is distributed under the same license as the Goooch package.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Goooch 1.0.0\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: Goooch Team\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Primary Menu"
+msgstr "主菜单"
+
+msgid "Footer Menu"
+msgstr "页脚菜单"
+
+msgid "Secondary Menu"
+msgstr "次级菜单"
+
+msgid "Primary Sidebar"
+msgstr "主侧边栏"
+
+msgid "Footer Widget Area"
+msgstr "页脚小工具区域"
+
+msgid "Toggle navigation"
+msgstr "切换导航"
+
+msgid "Shop"
+msgstr "商城"
+
+msgid "Log In"
+msgstr "登录"
+
+msgid "Company"
+msgstr "公司"
+
+msgid "Products"
+msgstr "产品"
+
+msgid "Support"
+msgstr "支持"
+
+msgid "Follow Us"
+msgstr "关注我们"
+
+msgid "Help Center"
+msgstr "帮助中心"
+
+msgid "Contact Us"
+msgstr "联系我们"
+
+msgid "FAQ"
+msgstr "常见问题"
+
+msgid "Facebook"
+msgstr "Facebook"
+
+msgid "Twitter"
+msgstr "Twitter"
+
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+msgid "YouTube"
+msgstr "YouTube"
+
+msgid "Copyright &copy; %d %s. All rights reserved."
+msgstr "版权所有 &copy; %d %s。保留所有权利。"
+
+msgid "Up-to date AI Tool Professional, Advanced & Free"
+msgstr "最新 AI 工具 专业版、高级版与免费版"
+
+msgid "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
+msgstr "您可以加密您录制的 Android 文件(或在线使用用户)。我们可以增加您处理的 Android 文件。只需查看所有工具即可在线使用大量文件。"
+
+msgid "Professional & Advanced features"
+msgstr "专业版和高级功能"
+
+msgid "Secure cloud storage"
+msgstr "安全云存储"
+
+msgid "24/7 customer support"
+msgstr "24/7 客户支持"
+
+msgid "Try free"
+msgstr "免费试用"
+
+msgid "Learn More"
+msgstr "了解更多"
+
+msgid "Our Products"
+msgstr "我们的产品"
+
+msgid "Why Choose Us"
+msgstr "为什么选择我们"
+
+msgid "Security First"
+msgstr "安全第一"
+
+msgid "Your data is encrypted and secured with enterprise-grade security protocols."
+msgstr "您的数据通过企业级安全协议进行加密和保护。"
+
+msgid "Lightning Fast"
+msgstr "闪电般快速"
+
+msgid "Optimized performance ensures quick processing and instant results every time."
+msgstr "优化的性能确保每次都能快速处理和即时获得结果。"
+
+msgid "24/7 Support"
+msgstr "24/7 支持"
+
+msgid "Our dedicated support team is always ready to help you with any questions."
+msgstr "我们的专业支持团队随时准备帮助您解答任何问题。"
+
+msgid "Experience"
+msgstr "经验"
+
+msgid "Software Downloads"
+msgstr "软件下载"
+
+msgid "Active Users"
+msgstr "活跃用户"
+
+msgid "What Our Users Say"
+msgstr "用户评价"
+
+msgid "Jessica"
+msgstr "Jessica"
+
+msgid "5-year veteran"
+msgstr "5 年老用户"
+
+msgid "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
+msgstr "太棒的应用了！我 5 岁孩子的平板电脑使用时间现在得到了控制。设置过滤限制非常简单。再也不用为订阅吵架了。"
+
+msgid "Lilian"
+msgstr "Lilian"
+
+msgid "Cooper"
+msgstr "Cooper"
+
+msgid "Product FAQs"
+msgstr "产品常见问题"
+
+msgid "PDFelement"
+msgstr "PDFelement"
+
+msgid "Best software PDF Edition in 2024"
+msgstr "2024 年最佳 PDF 软件版本"
+
+msgid "Tip 1: 7 Days to Here to do PDF"
+msgstr "提示 1：7 天内完成 PDF"
+
+msgid "Tip 2: 6 Ways to Here to do PDF"
+msgstr "提示 2：6 种方法完成 PDF"
+
+msgid "How to Recover from a PDF to Increasing in times"
+msgstr "如何从 PDF 恢复并增加时间"
+
+msgid "Top 5 to Try How to Reduce PDF Devices"
+msgstr "前 5 大尝试减少 PDF 设备的方法"
+
+msgid "WeiSeen"
+msgstr "WeiSeen"
+
+msgid "WeiSeen provides comprehensive solutions for device management and monitoring."
+msgstr "WeiSeen 为设备管理和监控提供全面的解决方案。"
+
+msgid "Virtual GPS"
+msgstr "虚拟 GPS"
+
+msgid "Virtual GPS allows you to simulate location and test location-based applications."
+msgstr "虚拟 GPS 允许您模拟位置并测试基于位置的应用程序。"
+
+msgid "Recover Everything: Photos&Data"
+msgstr "恢复一切：照片和数据"
+
+msgid "Recover your deleted files and data from your devices with ease."
+msgstr "轻松恢复您的设备上已删除的文件和数据。"
+
+msgid "All in One & One for All"
+msgstr "一体化与一统天下"
+
+msgid "Unlock all of your creative management with a one-time solution."
+msgstr "用一次性解决方案解锁您的所有创意管理。"
+
+msgid "Product Center"
+msgstr "产品中心"
+
+msgid "Edit %s"
+msgstr "编辑 %s"
+
+msgid "Pages:"
+msgstr "页面："
+
+msgid "Published on %s"
+msgstr "发布于 %s"
+
+msgid "Posted on %s"
+msgstr "发布于 %s"
+
+msgid "by %s"
+msgstr "作者 %s"
+
+msgid "Categories:"
+msgstr "分类："
+
+msgid "Tags:"
+msgstr "标签："
+
+msgid "Previous Post"
+msgstr "上一篇文章"
+
+msgid "Next Post"
+msgstr "下一篇文章"
+
+msgid "Read More"
+msgstr "阅读更多"
+
+msgid "No posts found."
+msgstr "未找到文章。"
+
+msgid "Search Results for: %s"
+msgstr "搜索结果：%s"
+
+msgid "No results found for your search."
+msgstr "未找到您的搜索结果。"
+
+msgid "Try searching again"
+msgstr "请重新搜索"
+
+msgid "Search..."
+msgstr "搜索..."
+
+msgid "Search for:"
+msgstr "搜索："
+
+msgid "Page Not Found"
+msgstr "页面未找到"
+
+msgid "The page you are looking for might have been removed or is temporarily unavailable."
+msgstr "您要查找的页面可能已被删除或暂时不可用。"
+
+msgid "Go to Homepage"
+msgstr "返回首页"
+
+msgid "Go Back"
+msgstr "返回"
+
+msgid "What can we help you find?"
+msgstr "我们能帮您找到什么？"
+
+msgid "One comment"
+msgstr "一条评论"
+
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] "%1$s 条评论"
+
+msgid "Older Comments"
+msgstr "较早的评论"
+
+msgid "Newer Comments"
+msgstr "较新的评论"
+
+msgid "Comments are closed."
+msgstr "评论已关闭。"
+
+msgid "Leave a Reply"
+msgstr "发表评论"
+
+msgid "Post Comment"
+msgstr "发布评论"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Email"
+msgstr "电子邮件"
+
+msgid "Website"
+msgstr "网站"
+
+msgid "Comment"
+msgstr "评论"
+
+msgid "News"
+msgstr "新闻"
+
+msgid "News post type"
+msgstr "新闻文章类型"
+
+msgid "Support"
+msgstr "支持"
+
+msgid "Support post type"
+msgstr "支持文章类型"
+
+msgid "Products"
+msgstr "产品"
+
+msgid "Product post type"
+msgstr "产品类型"
+
+msgid "FAQ Category"
+msgstr "FAQ 分类"
+
+msgid "User Guard"
+msgstr "用户卫士"
+
+msgid "News Category"
+msgstr "新闻分类"
+
+msgid "Page navigation"
+msgstr "页面导航"
+
+msgid "Previous"
+msgstr "上一页"
+
+msgid "Next"
+msgstr "下一页"
