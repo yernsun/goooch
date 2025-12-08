@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					wp_nav_menu(
 						array(
 							'theme_location'  => 'Footer Company',
-							'menu_class'      => 'footer-menu',
+							'menu_class'      => 'footer-company',
 							'container'       => false,
 							'fallback_cb'     => false,
 							'depth'           => 1,
@@ -30,7 +30,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 				<div class="col-lg-3 col-md-6 mb-4">
 					<h4><?php esc_html_e( 'Products', 'goooch' ); ?></h4>
-					<ul class="footer-menu">
+					<div class="footer-menu">
 						<?php
 						$products = get_posts(
 							array(
@@ -43,31 +43,31 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 						foreach ( $products as $product ) {
 							printf(
-								'<li><a href="%s">%s</a></li>',
+								'<div><a href="%s">%s</a></div>',
 								esc_url( get_permalink( $product->ID ) ),
 								esc_html( $product->post_title )
 							);
 						}
 						?>
-					</ul>
+					</div>
 				</div>
 
 				<div class="col-lg-3 col-md-6 mb-4">
 					<h4><?php esc_html_e( 'Support', 'goooch' ); ?></h4>
-					<ul class="footer-menu">
-						<li><a href="<?php echo esc_url( home_url( '/support' ) ); ?>"><?php esc_html_e( 'Help Center', 'goooch' ); ?></a></li>
-						<li><a href="<?php echo esc_url( home_url( '/contact' ) ); ?>"><?php esc_html_e( 'Contact Us', 'goooch' ); ?></a></li>
-						<li><a href="<?php echo esc_url( home_url( '/faq' ) ); ?>"><?php esc_html_e( 'FAQ', 'goooch' ); ?></a></li>
-					</ul>
+					<div class="footer-menu">
+						<div><a href="<?php echo esc_url( home_url( '/support' ) ); ?>"><?php esc_html_e( 'Help Center', 'goooch' ); ?></a></div>
+						<div><a href="<?php echo esc_url( home_url( '/contact' ) ); ?>"><?php esc_html_e( 'Contact Us', 'goooch' ); ?></a></div>
+						<div><a href="<?php echo esc_url( home_url( '/faq' ) ); ?>"><?php esc_html_e( 'FAQ', 'goooch' ); ?></a></div>
+					</div>
 				</div>
 
 				<div class="col-lg-3 col-md-6 mb-4">
 					<h4><?php esc_html_e( 'Follow Us', 'goooch' ); ?></h4>
 					<div class="social-links">
-						<a href="#" title="<?php esc_attr_e( 'Facebook', 'goooch' ); ?>" class="bi bi-facebook"><i class="bi bi-facebook"></i></a>
-						<a href="#" title="<?php esc_attr_e( 'Twitter', 'goooch' ); ?>" class="bi bi-twitter"><i class="bi bi-twitter"></i></a>
-						<a href="#" title="<?php esc_attr_e( 'LinkedIn', 'goooch' ); ?>" class="bi bi-linkedin"><i class="bi bi-linkedin"></i></a>
-						<a href="#" title="<?php esc_attr_e( 'YouTube', 'goooch' ); ?>" class="bi bi-youtube"><i class="bi bi-youtube"></i></a>
+						<a href="#" title="<?php esc_attr_e( 'Facebook', 'goooch' ); ?>"><i class="bi bi-facebook"></i></a>
+						<a href="#" title="<?php esc_attr_e( 'Twitter', 'goooch' ); ?>"><i class="bi bi-twitter"></i></a>
+						<a href="#" title="<?php esc_attr_e( 'LinkedIn', 'goooch' ); ?>"><i class="bi bi-linkedin"></i></a>
+						<a href="#" title="<?php esc_attr_e( 'YouTube', 'goooch' ); ?>"><i class="bi bi-youtube"></i></a>
 					</div>
 				</div>
 			</div>

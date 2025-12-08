@@ -9,10 +9,11 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-
+define( 'GOOOCH_THEME_VERSION', '0.0.3' );
+require_once __DIR__. '/setup_demo_data.php';
 /**
  * Set up theme defaults and register support for various WordPress features.
- *
+ * depends woocommerce plugin
  * @return void
  */
 function goooch_setup() {
@@ -28,6 +29,7 @@ function goooch_setup() {
 	// Enable support for Post Thumbnails
 	add_theme_support( 'post-thumbnails' );
 	set_post_thumbnail_size( 1200, 675, true );
+    add_theme_support( 'woocommerce' );
 
 	// Enable support for HTML5 markup
 	add_theme_support(
@@ -59,6 +61,7 @@ function goooch_setup() {
 		array(
 			'primary'   => esc_html__( 'Primary Menu', 'goooch' ),
 			'footer'    => esc_html__( 'Footer Menu', 'goooch' ),
+            'Footer Company' => esc_html__( 'Footer Company Menu', 'goooch' ),
 			'secondary' => esc_html__( 'Secondary Menu', 'goooch' ),
 		)
 	);
@@ -69,6 +72,20 @@ function goooch_setup() {
 
 	// Enable wide alignment for blocks
 	add_theme_support( 'align-wide' );
+
+	// Enable block-based theme features (WordPress 5.9+)
+	add_theme_support( 'wp-block-styles' );
+
+	// Enable responsive embeds (WordPress 5.4+)
+	add_theme_support( 'responsive-embeds' );
+
+	// Enable custom block spacing (WordPress 6.1+)
+	add_theme_support( 'block-spacing' );
+
+	// Enable link color picker for blocks (WordPress 6.2+)
+	add_theme_support( 'experimental-link-color' );
+
+    goooch_setup_demo_data();
 }
 add_action( 'after_setup_theme', 'goooch_setup' );
 
@@ -253,6 +270,7 @@ class Goooch_Bootstrap_NavWalker extends Walker_Nav_Menu {
 
 		$output .= '<a' . $attributes . '>';
 		$output .= $title;
+        // var_dump($item->post_title);
 		$output .= '</a>';
 	}
 }
@@ -312,33 +330,7 @@ function goooch_register_post_types() {
 			'menu_icon'   => 'dashicons-sos',
 		)
 	);
-
-    // Product Post Type
-    // register_post_type(
-    //     'product',
-    //     array(
-    //         'label'       => esc_html__( 'Products', 'goooch' ),
-    //         'description' => esc_html__( 'Product post type', 'goooch' ),
-    //         'public'      => true,
-    //         'has_archive' => true,
-    //         'rewrite'     => array( 'slug' => '' ),
-    //         'supports'    => array( 'title', 'editor', 'thumbnail', 'excerpt', 'comments', 'custom-fields' ),
-    //         'menu_icon'   => 'dashicons-cart',
-    //     )
-    // );
-
-    // Register custom meta field 'desc' for product
-    // register_post_meta(
-    //     'product',
-    //     'desc',
-    //     array(
-    //         'type'         => 'string',
-    //         'description'  => esc_html__( 'Product description', 'goooch' ),
-    //         'single'       => true,
-    //         'show_in_rest' => true,
-    //         'default'      => 'test desc',
-    //     )
-    // );
+    // setup 
 }
 add_action( 'init', 'goooch_register_post_types' );
 
@@ -371,13 +363,24 @@ function goooch_register_taxonomies() {
 		)
 	);
 
-	// User Guard Taxonomy for Support
+	// User Guide Taxonomy for Support
 	register_taxonomy(
-		'user-guard',
+		'user-guide',
 		'support',
 		array(
-			'label'        => esc_html__( 'User Guard', 'goooch' ),
-			'rewrite'      => array( 'slug' => 'user-guard' ),
+			'label'        => esc_html__( 'User Guide', 'goooch' ),
+			'rewrite'      => array( 'slug' => 'user-guide' ),
+			'hierarchical' => true,
+		)
+	);
+
+	// Contact Taxonomy for Support
+	register_taxonomy(
+		'contact',
+		'support',
+		array(
+			'label'        => esc_html__( 'Contact', 'goooch' ),
+			'rewrite'      => array( 'slug' => 'contact' ),
 			'hierarchical' => true,
 		)
 	);
@@ -420,3 +423,110 @@ function goooch_body_classes( $classes ) {
 	return $classes;
 }
 add_filter( 'body_class', 'goooch_body_classes' );
+
+/**
+ * Verify theme.json is loaded
+ * WordPress 6.0+ automatically loads theme.json
+ * This function ensures proper initialization
+ *
+ * @return void
+ */
+function goooch_verify_theme_json() {
+	$theme_json_path = get_template_directory() . '/theme.json';
+	
+	if ( file_exists( $theme_json_path ) ) {
+		// theme.json exists and will be automatically loaded by WordPress 6.0+
+		// No additional action needed
+		return;
+	}
+}
+add_action( 'after_setup_theme', 'goooch_verify_theme_json' );
+
+
+function goooch_get_supported_languages() {
+    return array(
+        'en_US' => 'English',
+        'de_DE' => 'Deutsch',
+        'ru_RU' => 'д.',
+        'zh_TW' => '繁體中文（台灣）',
+        'ja'    => '日本語',
+        'es_ES' => 'Español',
+        'fr_FR' => 'Français',
+        'id_ID' => 'Bahasa Indonesia',
+        'it_IT' => 'Italiano',
+        'pt_PT' => 'Português (Portugal)',
+        'pt_BR' => 'Português (Brasil)',
+        'zh_CN' => '简体中文',
+    );
+}
+
+/**
+ * Generate language selection dropdown, bootstrap styled
+ *
+ * @return string
+ */
+function goooch_get_lang_dropdown() {
+    $languages = goooch_get_supported_languages();
+    $current_locale = determine_locale();
+
+    $dropdown = '<div class="dropdown">';
+    $dropdown .= '<span class="dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">';
+    $dropdown .= isset( $languages[ $current_locale ] ) ? esc_html( $languages[ $current_locale ] ) : esc_html__( 'Select Language', 'goooch' );
+    $dropdown .= '</span>';
+    $dropdown .= '<ul class="dropdown-menu" aria-labelledby="languageDropdown">';
+    foreach ( $languages as $locale => $language_name ) {
+        $active_class = ( $locale === $current_locale ) ? ' active' : '';
+        $dropdown .= sprintf(
+            '<li><a class="dropdown-item%s" href="%s">%s</a></li>',
+            esc_attr( $active_class ),
+            esc_url( add_query_arg( 'lang', $locale ) ),
+            esc_html( $language_name )
+        );
+    }
+    
+    $dropdown .= '</ul>';
+    $dropdown .= '</div>';
+
+    return $dropdown;
+}
+
+/**
+ * 在主题激活时自动下载多语言语言包
+ */
+add_action( 'after_switch_theme', 'goooch_setup_languages_on_activate' );
+
+function goooch_setup_languages_on_activate() {
+
+    // 避免多次重复执行（可选）
+    if ( get_option( 'goooch_languages_initialized' ) ) {
+        return;
+    }
+
+    // 确保可以使用语言包安装函数
+    if ( ! function_exists( 'wp_download_language_pack' ) ) {
+        require_once ABSPATH . 'wp-admin/includes/translation-install.php';
+    }
+
+    // 需要支持的语言 locale 列表
+    $locales = array(
+        'en_US', // English
+        'de_DE', // Deutsch
+        'ru_RU', // Russian（假定“д.”=俄语）
+        'zh_TW', // 繁体中文（台湾）
+        'ja',    // Japanese
+        'es_ES', // Español（西班牙）
+        'fr_FR', // French
+        'id_ID', // Indonesia
+        'it_IT', // Italiano
+        'pt_PT', // Português（Portugal）
+        'pt_BR', // Português (Brasil)
+    );
+
+    foreach ( $locales as $locale ) {
+        // 会自动从 WordPress.org 拉取该语言的核心语言包（如果存在）
+        wp_download_language_pack( $locale );
+    }
+
+    // 标记已初始化
+    update_option( 'goooch_languages_initialized', 1 );
+}

@@ -115,111 +115,40 @@ get_header();
 						)
 					);
 
-					// 示例产品数据（如果没有产品）
-					if ( empty( $products ) ) {
-						$sample_products = array(
-							array(
-								'icon'  => 'bi-phone',
-								'color' => '#6BCF7F',
-								'title' => __( 'Location Notify', 'goooch' ),
-								'desc'  => __( 'Track WhatsApp Last seen Activity, Now With WaLastseen.', 'goooch' ),
-							),
-							array(
-								'icon'  => 'bi-shield-check',
-								'color' => '#4CAF50',
-								'title' => __( 'RewordD', 'goooch' ),
-								'desc'  => __( 'Change GPS location and enjoy joystick on iOS/Android device.', 'goooch' ),
-							),
-							array(
-								'icon'  => 'bi-phone-vibrate',
-								'color' => '#00BCD4',
-								'title' => __( 'iPhone Unlock For And', 'goooch' ),
-								'desc'  => __( 'Recover lost data from Android device and SD Card Hard Drive', 'goooch' ),
-							),
-							array(
-								'icon'  => 'bi-camera',
-								'color' => '#2196F3',
-								'title' => __( 'Photo Recovery', 'goooch' ),
-								'desc'  => __( 'Statistics are clearly shown to your contacts.', 'goooch' ),
-							),
-							array(
-								'icon'  => 'bi-people',
-								'color' => '#9C27B0',
-								'title' => __( 'TeamViewer', 'goooch' ),
-								'desc'  => __( 'Statistics are clearly shown to your contacts.', 'goooch' ),
-							),
-							array(
-								'icon'  => 'bi-shield',
-								'color' => '#673AB7',
-								'title' => __( 'Protective Guard', 'goooch' ),
-								'desc'  => __( 'Statistics are clearly shown to your contacts.', 'goooch' ),
-							),
-						);
+					
+                    // 使用实际产品数据
+                    $chunks = array_chunk( $products, 3 );
+                    $active = true;
 
-						// 每页显示3个产品
-						$chunks = array_chunk( $sample_products, 3 );
-						$active = true;
-
-						foreach ( $chunks as $chunk ) {
-							?>
-							<div class="carousel-item <?php echo $active ? 'active' : ''; ?>">
-								<div class="row g-4">
-									<?php foreach ( $chunk as $product ) : ?>
-										<div class="col-lg-4 col-md-6">
-											<div class="product-card-new">
-												<div class="product-icon" style="background-color: <?php echo esc_attr( $product['color'] ); ?>;">
-													<i class="<?php echo esc_attr( $product['icon'] ); ?>"></i>
-												</div>
-												<h5 class="product-title"><?php echo esc_html( $product['title'] ); ?></h5>
-												<p class="product-description"><?php echo esc_html( $product['desc'] ); ?></p>
-												<a href="#" class="product-link">
-													<?php esc_html_e( 'Learn More', 'goooch' ); ?> <i class="bi bi-arrow-right"></i>
-												</a>
-											</div>
-										</div>
-									<?php endforeach; ?>
-								</div>
-							</div>
-							<?php
-							$active = false;
-						}
-					} else {
-						// 使用实际产品数据
-						$chunks = array_chunk( $products, 3 );
-						$active = true;
-
-						foreach ( $chunks as $chunk ) {
-							?>
-							<div class="carousel-item <?php echo $active ? 'active' : ''; ?>">
-								<div class="row g-4">
-									<?php foreach ( $chunk as $product ) : ?>
-										<div class="col-lg-4 col-md-6">
-                                            <div class="card">
-                                                <div class="card-body product-card-new">
-                                                    <?php if ( has_post_thumbnail( $product->ID ) ) : ?>
-                                                        <div class="product-icon">
-                                                            <?php echo get_the_post_thumbnail( $product->ID, 'thumbnail' ); ?>
-                                                        </div>
-                                                    <?php else : ?>
-                                                        <div class="product-icon">
-                                                            <i class="bi bi-box"></i>
-                                                            <b> <?php echo esc_html( $product->post_title ); ?> </b>
-                                                        </div>
-                                                    <?php endif; ?>
-                                                    <p class="product-description"><?php echo esc_html( wp_trim_words( $product->post_excerpt, 15 ) ); ?></p>
-                                                    <a href="<?php echo esc_url( get_permalink( $product->ID ) ); ?>" class="product-link">
-                                                        <?php esc_html_e( 'Learn More', 'goooch' ); ?> <i class="bi bi-arrow-right"></i>
-                                                    </a>
-                                                </div>
-                                                  <img class="card-img-bottom" src="" alt="Card image cap">
-                                            </div>
-										</div>
-									<?php endforeach; ?>
-								</div>
-							</div>
-							<?php
-							$active = false;
-						}
+                    foreach ( $chunks as $chunk ) {
+                        ?>
+                        <div class="carousel-item <?php echo $active ? 'active' : ''; ?>">
+                            <div class="row g-4">
+                                <?php foreach ( $chunk as $product ) : ?>
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="card p-4">
+                                            <a href="<?php echo esc_url( get_permalink( $product->ID ) ); ?>" class="product-card-new">
+                                                <?php if ( has_post_thumbnail( $product->ID ) ) : ?>
+                                                    <div class="product-icon">
+                                                        <?php echo get_the_post_thumbnail( $product->ID, 'thumbnail' ); ?>
+                                                    </div>
+                                                <?php else : ?>
+                                                    <div class="product-icon">
+                                                        <i class="bi bi-box"></i>
+                                                        <b> <?php echo esc_html( $product->post_title ); ?> </b>
+                                                    </div>
+                                                <?php endif; ?>
+                                                <p class="product-description"><?php echo esc_html( $product->post_excerpt); ?></p>
+                                            
+                                            </a>
+                                            <img class="card-img-bottom" src="<?php echo esc_url( get_the_post_thumbnail_url( $product->ID, 'full' ) ); ?>" alt="Card image cap">
+                                        </div>
+                                    </div>
+                                <?php endforeach; ?>
+                            </div>
+                        </div>
+                        <?php
+                        $active = false;
 					}
 					?>
 				</div>
@@ -234,25 +163,20 @@ get_header();
 		
             <div class="row my-4">
 				<div class="col-12">
-                    <div class="carousel-indicators">
+                    <div class="carousel-nav-custom text-center mt-3">
+                        <button class="btn-nav-prev" type="button" data-bs-target="#productsCarousel" data-bs-slide="prev">
+                            <i class="bi bi-chevron-left"></i>
+                        </button>
                         <?php for ( $i = 0; $i < ceil( count( $products ) / 3 ); $i++ ) : ?>
-                            <button type="button" data-bs-target="#productsCarousel" data-bs-slide-to="<?php echo esc_attr( $i ); ?>" class="<?php echo $i === 0 ? 'active' : ''; ?>" aria-current="<?php echo $i === 0 ? 'true' : 'false'; ?>" aria-label="<?php printf( esc_html__( 'Slide %d', 'goooch' ), $i + 1 ); ?>">
+                            <span  data-bs-target="#productsCarousel" data-bs-slide-to="<?php echo esc_attr( $i ); ?>" class="<?php echo $i === 0 ? 'active' : ''; ?>" aria-current="<?php echo $i === 0 ? 'true' : 'false'; ?>" aria-label="<?php printf( esc_html__( 'Slide %d', 'goooch' ), $i + 1 ); ?>">
                                 <?php echo esc_html( $i + 1 ); ?>/<?php echo esc_html( ceil( count( $products ) / 3 ) ); ?>
-                            </button>
+                            </span>
                         <?php endfor; ?>
+                        <button class="btn-nav-next" type="button" data-bs-target="#productsCarousel" data-bs-slide="next">
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
                     </div>
-					<!-- <div class="d-flex justify-content-between align-items-center">
 					
-						<div class="carousel-nav-custom">
-							<button class="btn-nav-prev" type="button" data-bs-target="#productsCarousel" data-bs-slide="prev">
-								<i class="bi bi-chevron-left"></i>
-							</button>
-							<span class="nav-divider">1/7</span>
-							<button class="btn-nav-next" type="button" data-bs-target="#productsCarousel" data-bs-slide="next">
-								<i class="bi bi-chevron-right"></i>
-							</button>
-						</div>
-					</div> -->
 				</div>
 			</div>
         </div>
@@ -395,12 +319,13 @@ get_header();
 
 			<div class="row">
 				<div class="col-lg-4 mb-4">
-					<div class="faq-illustration">
-						<div class="faq-icon-wrapper">
-							<i class="bi bi-question-circle"></i>
-							<span class="faq-badge">FAQ</span>
-						</div>
-					</div>
+                    <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/home_faq.svg' ); ?>" 
+                         alt="<?php esc_attr_e( 'FAQ Illustration', 'goooch' ); ?>"
+                            class="img-fluid"
+                            style="width: 100%; 100%;"
+                            onerror="this.style.display='none'"
+                        >
+					
 				</div>
 
 				<div class="col-lg-8">
@@ -468,12 +393,13 @@ get_header();
 						</div>
 					</div>
 
-					<div class="text-center mt-4">
-						<a href="<?php echo esc_url( home_url( '/faq' ) ); ?>" class="btn btn-outline-primary">
+					
+				</div>
+                <div class="text-center mt-4">
+						<a href="<?php echo esc_url( home_url( '/support' ) ); ?>" class="btn btn-outline-primary">
 							<?php esc_html_e( 'Learn More', 'goooch' ); ?>
 						</a>
 					</div>
-				</div>
 			</div>
 		</div>
 	</section>
@@ -485,7 +411,7 @@ get_header();
 			<p class="cta-subtitle mb-5">
 				<?php esc_html_e( 'Unlock all of your phone management problems using a one-time solution.', 'goooch' ); ?>
 			</p>
-			<a href="<?php echo esc_url( home_url( '/products' ) ); ?>" class="btn btn-cta">
+			<a href="<?php echo esc_url( home_url( '/product' ) ); ?>" class="btn btn-cta">
 				<?php esc_html_e( 'Product Center', 'goooch' ); ?> <i class="bi bi-arrow-up-right ms-2"></i>
 			</a>
 		</div>

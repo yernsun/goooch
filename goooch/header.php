@@ -8,8 +8,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-?>
-<!doctype html>
+?><!doctype html>
 <html <?php language_attributes(); ?>>
 <head>
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
@@ -20,7 +19,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <body <?php body_class(); ?>>
 	<?php wp_body_open(); ?>
-
 	<header class="navbar navbar-expand-lg navbar-light sticky-top">
 		<div class="container-fluid">
 			<?php
@@ -43,6 +41,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 			<div class="collapse navbar-collapse" id="navbarNav">
 				<?php
+                /*
 				wp_nav_menu(
 					array(
 						'theme_location'  => 'primary',
@@ -52,13 +51,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 						'depth'           => 2,
 						'walker'          => new Goooch_Bootstrap_NavWalker(),
 					)
-				);
+				);*/
 				?>
 
 				<div class="ms-lg-3">
 					<a href="<?php echo esc_url( home_url( '/shop' ) ); ?>" class="btn btn-primary btn-sm me-2"><?php esc_html_e( 'Shop', 'goooch' ); ?></a>
 					<a href="<?php echo esc_url( home_url( '/login' ) ); ?>" class="btn btn-outline-primary btn-sm"><?php esc_html_e( 'Log In', 'goooch' ); ?></a>
 				</div>
+                <?php
+                echo goooch_get_lang_dropdown();
+                ?>
 			</div>
 		</div>
 	</header>
