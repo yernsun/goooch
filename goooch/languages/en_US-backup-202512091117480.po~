@@ -1,0 +1,330 @@
+# Goooch Theme English Translation
+# Copyright (C) 2024 Goooch
+# This file is distributed under the same license as the Goooch package.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Goooch 1.0.0\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: Goooch Team\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Primary Menu"
+msgstr "Primary Menu"
+
+msgid "Footer Menu"
+msgstr "Footer Menu"
+
+msgid "Secondary Menu"
+msgstr "Secondary Menu"
+
+msgid "Primary Sidebar"
+msgstr "Primary Sidebar"
+
+msgid "Footer Widget Area"
+msgstr "Footer Widget Area"
+
+msgid "Toggle navigation"
+msgstr "Toggle navigation"
+
+msgid "Shop"
+msgstr "Shop"
+
+msgid "Log In"
+msgstr "Log In"
+
+msgid "Company"
+msgstr "Company"
+
+msgid "Products"
+msgstr "Products"
+
+msgid "Support"
+msgstr "Support"
+
+msgid "Follow Us"
+msgstr "Follow Us"
+
+msgid "Help Center"
+msgstr "Help Center"
+
+msgid "Contact Us"
+msgstr "Contact Us"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Facebook"
+msgstr "Facebook"
+
+msgid "Twitter"
+msgstr "Twitter"
+
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+msgid "YouTube"
+msgstr "YouTube"
+
+msgid "Copyright &copy; %d %s. All rights reserved."
+msgstr "Copyright &copy; %d %s. All rights reserved."
+
+msgid "Up-to date AI Tool Professional, Advanced & Free"
+msgstr "Up-to date AI Tool Professional, Advanced & Free"
+
+msgid "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
+msgstr "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
+
+msgid "Professional & Advanced features"
+msgstr "Professional & Advanced features"
+
+msgid "Secure cloud storage"
+msgstr "Secure cloud storage"
+
+msgid "24/7 customer support"
+msgstr "24/7 customer support"
+
+msgid "Try free"
+msgstr "Try free"
+
+msgid "Learn More"
+msgstr "Learn More"
+
+msgid "Our Products"
+msgstr "Our Products"
+
+msgid "Why Choose Us"
+msgstr "Why Choose Us"
+
+msgid "Security First"
+msgstr "Security First"
+
+msgid "Your data is encrypted and secured with enterprise-grade security protocols."
+msgstr "Your data is encrypted and secured with enterprise-grade security protocols."
+
+msgid "Lightning Fast"
+msgstr "Lightning Fast"
+
+msgid "Optimized performance ensures quick processing and instant results every time."
+msgstr "Optimized performance ensures quick processing and instant results every time."
+
+msgid "24/7 Support"
+msgstr "24/7 Support"
+
+msgid "Our dedicated support team is always ready to help you with any questions."
+msgstr "Our dedicated support team is always ready to help you with any questions."
+
+msgid "Experience"
+msgstr "Experience"
+
+msgid "Software Downloads"
+msgstr "Software Downloads"
+
+msgid "Active Users"
+msgstr "Active Users"
+
+msgid "What Our Users Say"
+msgstr "What Our Users Say"
+
+msgid "Jessica"
+msgstr "Jessica"
+
+msgid "5-year veteran"
+msgstr "5-year veteran"
+
+msgid "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
+msgstr "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
+
+msgid "Lilian"
+msgstr "Lilian"
+
+msgid "Cooper"
+msgstr "Cooper"
+
+msgid "Product FAQs"
+msgstr "Product FAQs"
+
+msgid "PDFelement"
+msgstr "PDFelement"
+
+msgid "Best software PDF Edition in 2024"
+msgstr "Best software PDF Edition in 2024"
+
+msgid "Tip 1: 7 Days to Here to do PDF"
+msgstr "Tip 1: 7 Days to Here to do PDF"
+
+msgid "Tip 2: 6 Ways to Here to do PDF"
+msgstr "Tip 2: 6 Ways to Here to do PDF"
+
+msgid "How to Recover from a PDF to Increasing in times"
+msgstr "How to Recover from a PDF to Increasing in times"
+
+msgid "Top 5 to Try How to Reduce PDF Devices"
+msgstr "Top 5 to Try How to Reduce PDF Devices"
+
+msgid "WeiSeen"
+msgstr "WeiSeen"
+
+msgid "WeiSeen provides comprehensive solutions for device management and monitoring."
+msgstr "WeiSeen provides comprehensive solutions for device management and monitoring."
+
+msgid "Virtual GPS"
+msgstr "Virtual GPS"
+
+msgid "Virtual GPS allows you to simulate location and test location-based applications."
+msgstr "Virtual GPS allows you to simulate location and test location-based applications."
+
+msgid "Recover Everything: Photos&Data"
+msgstr "Recover Everything: Photos&Data"
+
+msgid "Recover your deleted files and data from your devices with ease."
+msgstr "Recover your deleted files and data from your devices with ease."
+
+msgid "All in One & One for All"
+msgstr "All in One & One for All"
+
+msgid "Unlock all of your creative management with a one-time solution."
+msgstr "Unlock all of your creative management with a one-time solution."
+
+msgid "Product Center"
+msgstr "Product Center"
+
+msgid "Edit %s"
+msgstr "Edit %s"
+
+msgid "Pages:"
+msgstr "Pages:"
+
+msgid "Published on %s"
+msgstr "Published on %s"
+
+msgid "Posted on %s"
+msgstr "Posted on %s"
+
+msgid "by %s"
+msgstr "by %s"
+
+msgid "Categories:"
+msgstr "Categories:"
+
+msgid "Tags:"
+msgstr "Tags:"
+
+msgid "Previous Post"
+msgstr "Previous Post"
+
+msgid "Next Post"
+msgstr "Next Post"
+
+msgid "Read More"
+msgstr "Read More"
+
+msgid "No posts found."
+msgstr "No posts found."
+
+msgid "Search Results for: %s"
+msgstr "Search Results for: %s"
+
+msgid "No results found for your search."
+msgstr "No results found for your search."
+
+msgid "Try searching again"
+msgstr "Try searching again"
+
+msgid "Search..."
+msgstr "Search..."
+
+msgid "Search for:"
+msgstr "Search for:"
+
+msgid "Page Not Found"
+msgstr "Page Not Found"
+
+msgid "The page you are looking for might have been removed or is temporarily unavailable."
+msgstr "The page you are looking for might have been removed or is temporarily unavailable."
+
+msgid "Go to Homepage"
+msgstr "Go to Homepage"
+
+msgid "Go Back"
+msgstr "Go Back"
+
+msgid "What can we help you find?"
+msgstr "What can we help you find?"
+
+msgid "One comment"
+msgstr "One comment"
+
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] "%1$s comment"
+msgstr[1] "%1$s comments"
+
+msgid "Older Comments"
+msgstr "Older Comments"
+
+msgid "Newer Comments"
+msgstr "Newer Comments"
+
+msgid "Comments are closed."
+msgstr "Comments are closed."
+
+msgid "Leave a Reply"
+msgstr "Leave a Reply"
+
+msgid "Post Comment"
+msgstr "Post Comment"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Comment"
+msgstr "Comment"
+
+msgid "News"
+msgstr "News"
+
+msgid "News post type"
+msgstr "News post type"
+
+msgid "Support"
+msgstr "Support"
+
+msgid "Support post type"
+msgstr "Support post type"
+
+msgid "Products"
+msgstr "Products"
+
+msgid "Product post type"
+msgstr "Product post type"
+
+msgid "FAQ Category"
+msgstr "FAQ Category"
+
+msgid "User Guard"
+msgstr "User Guard"
+
+msgid "News Category"
+msgstr "News Category"
+
+msgid "Page navigation"
+msgstr "Page navigation"
+
+msgid "Previous"
+msgstr "Previous"
+
+msgid "Next"
+msgstr "Next"

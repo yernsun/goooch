@@ -1,0 +1,2 @@
+<?php
+return ['project-id-version'=>'Goooch 1.0.0','report-msgid-bugs-to'=>'https://goooch.com','pot-creation-date'=>'2024-01-01 00:00:00+00:00','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','po-revision-date'=>'2025-12-09 12:45+0000','last-translator'=>'','language-team'=>'Japanese','language'=>'ja','plural-forms'=>'nplurals=1; plural=0;','x-generator'=>'Loco https://localise.biz/','x-loco-version'=>'2.8.0; wp-6.9; php-8.3.28','messages'=>[]];

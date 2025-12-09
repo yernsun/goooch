@@ -103,8 +103,8 @@ $query = new WP_Query( $args );
 			<div class="row g-4">
 				<!-- Left Sidebar - Taxonomies Accordion -->
 				<div class="col-lg-3 col-md-12">
-					<div class="2support-sidebar">
-						<div class="accordion accordion-flush" id="2taxonomyAccordion">
+					<div class="support-sidebar">
+						<div class="accordion accordion-flush" id="taxonomyAccordion">
 							<?php
 							// Loop through each taxonomy
 							$taxonomy_index = 0;

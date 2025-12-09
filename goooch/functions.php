@@ -329,8 +329,8 @@ function goooch_register_post_types() {
 			'label'       => esc_html__( 'Support', 'goooch' ),
 			'description' => esc_html__( 'Support post type', 'goooch' ),
 			'public'      => true,
-			'has_archive' => true,
-			'rewrite'     => array( 'slug' => 'support' ),
+			// 'has_archive' => true,
+			'rewrite'     => array( 'slug' => 'support-item' ),
 			'supports'    => array( 'title', 'editor', 'thumbnail', 'excerpt', 'comments' ),
 			'menu_icon'   => 'dashicons-sos',
 		)
@@ -357,53 +357,74 @@ add_action( 'init', function() {
  * @return void
  */
 function goooch_register_taxonomies() {
-	// FAQ Taxonomy for Support, allow to access the list page
-	register_taxonomy(
-		'faq-category',
-		'support',
-		array(
-			'label'        => esc_html__( 'FAQ Category', 'goooch' ),
-			'rewrite'      => array( 'slug' => 'faq' ),
-			'hierarchical' => true,
-            'show_ui'      => true,
-		)
-	);
 
-	// User Guide Taxonomy for Support
-	register_taxonomy(
-		'user-guide',
-		'support',
-		array(
-			'label'        => esc_html__( 'User Guide', 'goooch' ),
-			'rewrite'      => array(
-                'slug' => 'user-guide',
+    // Support Taxonomies
+    register_taxonomy(
+        'support-category',
+        'support',
+        array(
+            'label'        => esc_html__( 'Support Category', 'goooch' ),
+            'rewrite'      => array(
+                'slug' => 'support',
                 'with_front' => false,
-                'hierarchical' => true
+                'hierarchical' => true,
             ),
-			'hierarchical' => true,
+            'hierarchical' => true,
+            'show_ui'      => true,
             'public'            => true,
             'publicly_queryable'=> true,
             'show_in_nav_menus' => true,
-            'show_ui'           => true,
             'show_admin_column' => true,
-		)
-	);
+        )
+    );
 
-	// Contact Taxonomy for Support
-	register_taxonomy(
-		'contact',
-		'support',
-		array(
-			'label'        => esc_html__( 'Contact', 'goooch' ),
-			'rewrite'      => array( 'slug' => 'contact' ),
-			'hierarchical' => true,
-            'public'            => true,
-            'publicly_queryable'=> true,
-            'show_in_nav_menus' => true,
-            'show_ui'           => true,
-            'show_admin_column' => true,
-		)
-	);
+	// // FAQ Taxonomy for Support, allow to access the list page
+	// register_taxonomy(
+	// 	'faq-category',
+	// 	'support',
+	// 	array(
+	// 		'label'        => esc_html__( 'FAQ Category', 'goooch' ),
+	// 		'rewrite'      => array( 'slug' => 'faq' ),
+	// 		'hierarchical' => true,
+    //         'show_ui'      => true,
+	// 	)
+	// );
+
+	// // User Guide Taxonomy for Support
+	// register_taxonomy(
+	// 	'user-guide',
+	// 	'support',
+	// 	array(
+	// 		'label'        => esc_html__( 'User Guide', 'goooch' ),
+	// 		'rewrite'      => array(
+    //             'slug' => 'user-guide',
+    //             'with_front' => false,
+    //             'hierarchical' => true
+    //         ),
+	// 		'hierarchical' => true,
+    //         'public'            => true,
+    //         'publicly_queryable'=> true,
+    //         'show_in_nav_menus' => true,
+    //         'show_ui'           => true,
+    //         'show_admin_column' => true,
+	// 	)
+	// );
+
+	// // Contact Taxonomy for Support
+	// register_taxonomy(
+	// 	'contact',
+	// 	'support',
+	// 	array(
+	// 		'label'        => esc_html__( 'Contact', 'goooch' ),
+	// 		'rewrite'      => array( 'slug' => 'contact' ),
+	// 		'hierarchical' => true,
+    //         'public'            => true,
+    //         'publicly_queryable'=> true,
+    //         'show_in_nav_menus' => true,
+    //         'show_ui'           => true,
+    //         'show_admin_column' => true,
+	// 	)
+	// );
 
 	// Category for News
 	register_taxonomy(
@@ -589,8 +610,8 @@ function goooch_get_lang_dropdown_pl() {
     $languages = $languages = pll_the_languages( [
         'raw' => 1,
     ] );
-    $dropdown = '<div class="dropdown-center">';
-    $dropdown .= '<span class="dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">';
+    $dropdown = '<li class="nav-item dropdown">';
+    $dropdown .= '<span class="nav-link dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">';
     $dropdown .= pll_current_language( 'name' );
     $dropdown .= '</span>';
     $dropdown .= '<ul class="dropdown-menu" aria-labelledby="languageDropdown">';
@@ -606,7 +627,7 @@ function goooch_get_lang_dropdown_pl() {
         );
     }
     $dropdown .= '</ul>';
-    $dropdown .= '</div>';
+    $dropdown .= '</li>';
 
     return $dropdown;
 }
@@ -739,4 +760,151 @@ function goooch_get_products( $args = array() ) {
         )
     );
     return $posts;
+}
+
+add_filter('pre_option_home', function () {
+    $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? "https://" : "http://";
+    return $protocol . $_SERVER['HTTP_HOST'];
+});
+
+
+function goooch_add_lang_prefix_to_url($url) {
+
+    // 不处理后台链接 / AJAX / admin-ajax
+    if ( is_admin() ) {
+        return $url;
+    }
+
+    // Polylang 必须存在
+    if ( ! function_exists('pll_current_language') ) {
+        return $url;
+    }
+
+    // 外部链接不处理
+    $host = wp_parse_url( home_url(), PHP_URL_HOST );
+    $url_host = wp_parse_url( $url, PHP_URL_HOST );
+
+    if ( $url_host && $url_host !== $host ) {
+        return $url;
+    }
+
+    // 获取当前语言前缀
+    $lang = pll_current_language();
+    if ( ! $lang ) return $url;
+
+    $path = wp_parse_url( $url, PHP_URL_PATH );
+    if ( ! $path ) return $url;
+
+    // 已经有前缀则不重复添加
+    $segments = explode('/', trim($path, '/'));
+    if ( isset($segments[0]) && $segments[0] === $lang ) {
+        return $url;
+    }
+
+    // 排除根路径
+    if ($path === '/' || $path === '') {
+        return '/' . $lang . '/';
+    }
+
+    // 为相对路径添加语言前缀
+    $new_path = '/' . $lang . $path;
+
+    // 组合新 URL
+    $scheme = wp_parse_url($url, PHP_URL_SCHEME);
+    $host   = wp_parse_url($url, PHP_URL_HOST);
+    $port   = wp_parse_url($url, PHP_URL_PORT);
+    $query  = wp_parse_url($url, PHP_URL_QUERY);
+    $fragment = wp_parse_url($url, PHP_URL_FRAGMENT);
+
+    $new_url = ($scheme ? "$scheme://" : '');
+    $new_url .= ($host ? $host : '');
+    $new_url .= ($port ? ":$port" : '');
+    $new_url .= $new_path;
+    $new_url .= ($query ? "?$query" : '');
+    $new_url .= ($fragment ? "#$fragment" : '');
+
+    return $new_url;
+}
+
+
+
+/**
+ * 递归遍历并显示 support-category 分类的层级结构,最多支持两级，超过2级不显示
+ * 1. bootstrap accordion 风格，第一层支持折叠，第二层为链接列表
+ * 2. 按照添加顺序显示
+ * 3. 使用链接而不是button
+ * 4. 如果当前URL中的分类在某个分类下，则该分类默认展开，否则默认折叠
+ * 4. 对于当前页面所属分类，添加 active 类
+ *
+ * @param int $parent 父级分类 ID，默认 0（顶级分类）
+ * @param int $level 当前层级，默认 0
+ */
+function goooch_walk_support_categories( $parent = 0, $level = 0 ) {
+    $args = array(
+        'taxonomy'     => 'support-category',
+        'parent'       => $parent,
+        'hide_empty'   => false,
+        'orderby'      => 'term_id',
+        'order'        => 'ASC',
+    );
+    $terms = get_terms( $args );
+
+    if ( ! empty( $terms ) && ! is_wp_error( $terms ) ) {
+        echo '<div class="accordion support-accordion" id="supportCategoryAccordionLevel' . esc_attr( $level ) . '">';
+
+        foreach ( $terms as $term ) {
+            $term_link = get_term_link( $term );
+            $is_current_term = is_tax( 'support-category', $term->slug );
+            $has_current_descendant = false;
+
+            // 检查当前分类或其子分类是否为当前页面所属分类
+            if ( $is_current_term ) {
+                $has_current_descendant = true;
+            } else {
+                $descendants = get_terms( array(
+                    'taxonomy'   => 'support-category',
+                    'child_of'   => $term->term_id,
+                    'hide_empty' => false,
+                ) );
+                foreach ( $descendants as $descendant ) {
+                    if ( is_tax( 'support-category', $descendant->slug ) ) {
+                        $has_current_descendant = true;
+                        break;
+                    }
+                }
+            }
+
+            $collapse_id = 'collapseTerm' . esc_attr( $term->term_id );
+            $heading_id = 'headingTerm' . esc_attr( $term->term_id );
+            $is_expanded = $has_current_descendant ? 'show' : '';
+
+            if ( $level === 0 ) {
+                // 第一层，使用折叠面板
+                echo '<div class="accordion-item">';
+                echo '<h2 class="accordion-header" id="' . esc_attr( $heading_id ) . '">';
+                echo '<button class="accordion-button support-category-link' . ( $is_expanded ? '' : ' collapsed' ) . '" type="button" data-bs-toggle="collapse" data-bs-target="#' . esc_attr( $collapse_id ) . '" aria-expanded="' . ( $has_current_descendant ? 'true' : 'false' ) . '" aria-controls="' . esc_attr( $collapse_id ) . '">';
+                echo esc_html( $term->name );
+                echo '</button>';
+                echo '</h2>';
+                echo '<div id="' . esc_attr( $collapse_id ) . '" class="accordion-collapse collapse ' . esc_attr( $is_expanded ) . '" aria-labelledby="' . esc_attr( $heading_id ) . '" data-bs-parent="#supportCategoryAccordionLevel' . esc_attr( $level ) . '">';
+                echo '<div class="accordion-body">';
+
+                // 递归调用显示子分类
+                goooch_walk_support_categories( $term->term_id, $level + 1 );
+
+                echo '</div>'; // accordion-body
+                echo '</div>'; // accordion-collapse
+                echo '</div>'; // accordion-item
+            } elseif ( $level === 1 ) {
+                // 第二层，显示为链接列表
+                $active_class = $is_current_term ? ' active' : '';
+                echo '<div class="mb-2">';
+                echo '<a href="' . esc_url( $term_link ) . '" class="d-block support-subcategory' . esc_attr( $active_class ) . '">' . esc_html( $term->name ) . '</a>';
+                echo '</div>';
+            }
+        }
+
+        echo '</div>'; // accordion
+    }
+
 }

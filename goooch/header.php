@@ -62,10 +62,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                     </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="<?php echo esc_url( home_url( '/news' ) ); ?>"><?php esc_html_e( 'News', 'goooch' ); ?></a>
+                        <a class="nav-link" href="<?php echo get_post_type_archive_link( 'news' ); ?>"><?php esc_html_e( 'News', 'goooch' ); ?></a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="<?php echo esc_url( home_url( '/support' ) ); ?>" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle" href="<?php echo get_post_type_archive_link( 'support' ); ?>" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <?php esc_html_e( 'Support', 'goooch' ); ?>
                         </a>
                         <ul class="dropdown-menu">
@@ -87,6 +87,9 @@ if ( ! defined( 'ABSPATH' ) ) {
                             </li>
                         </ul>
                     </li>
+                    <?php
+                        echo goooch_get_lang_dropdown_pl();
+                        ?>
                     <li class="nav-item">
                         <a href="<?php echo esc_url( home_url( '/search' ) ); ?>" class="nav-link">
                             <i class="bi bi-search"></i>
@@ -106,9 +109,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                    
 
                 </ul>
-                <?php
-                        echo goooch_get_lang_dropdown_pl();
-                        ?>
+                
 			</div>
 		</div>
     </nav>

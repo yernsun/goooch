@@ -1288,7 +1288,7 @@ footer {
   text-decoration: none;
   font-weight: 600;
   transition: all 0.3s ease;
-  background-color: transparent;
+  background-color: #ffffff;
   border: none;
   width: 100%;
   text-align: left;
@@ -1301,8 +1301,8 @@ footer {
 }
 
 .support-category-link:not(.collapsed) {
-  background-color: var(--primary-color);
-  color: #ffffff;
+  background-color: var(--primary-color) !important;
+  color: #ffffff !important;
 }
 
 .support-category-link i:first-child {

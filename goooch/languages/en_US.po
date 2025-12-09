@@ -1,211 +1,42 @@
 # Goooch Theme English Translation
 # Copyright (C) 2024 Goooch
 # This file is distributed under the same license as the Goooch package.
-
 msgid ""
 msgstr ""
 "Project-Id-Version: Goooch 1.0.0\n"
 "POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
-"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2025-12-09 11:17+0000\n"
 "Last-Translator: Goooch Team\n"
-"Language-Team: English\n"
+"Language-Team: English (United States)\n"
 "Language: en_US\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Loco https://localise.biz/"
 
-msgid "Primary Menu"
-msgstr "Primary Menu"
-
-msgid "Footer Menu"
-msgstr "Footer Menu"
-
-msgid "Secondary Menu"
-msgstr "Secondary Menu"
-
-msgid "Primary Sidebar"
-msgstr "Primary Sidebar"
-
-msgid "Footer Widget Area"
-msgstr "Footer Widget Area"
-
-msgid "Toggle navigation"
-msgstr "Toggle navigation"
-
-msgid "Shop"
-msgstr "Shop"
-
-msgid "Log In"
-msgstr "Log In"
-
-msgid "Company"
-msgstr "Company"
-
-msgid "Products"
-msgstr "Products"
-
-msgid "Support"
-msgstr "Support"
-
-msgid "Follow Us"
-msgstr "Follow Us"
-
-msgid "Help Center"
-msgstr "Help Center"
-
-msgid "Contact Us"
-msgstr "Contact Us"
-
-msgid "FAQ"
-msgstr "FAQ"
-
-msgid "Facebook"
-msgstr "Facebook"
-
-msgid "Twitter"
-msgstr "Twitter"
-
-msgid "LinkedIn"
-msgstr "LinkedIn"
-
-msgid "YouTube"
-msgstr "YouTube"
-
-msgid "Copyright &copy; %d %s. All rights reserved."
-msgstr "Copyright &copy; %d %s. All rights reserved."
-
-msgid "Up-to date AI Tool Professional, Advanced & Free"
-msgstr "Up-to date AI Tool Professional, Advanced & Free"
-
-msgid "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
-msgstr "You encrypt the Android files you record (or use a user to use online). We can increase the Android files you work. Just look for all the tools to use include lot to use online."
-
-msgid "Professional & Advanced features"
-msgstr "Professional & Advanced features"
-
-msgid "Secure cloud storage"
-msgstr "Secure cloud storage"
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] "%1$s comment"
+msgstr[1] "%1$s comments"
 
 msgid "24/7 customer support"
 msgstr "24/7 customer support"
 
-msgid "Try free"
-msgstr "Try free"
-
-msgid "Learn More"
-msgstr "Learn More"
-
-msgid "Our Products"
-msgstr "Our Products"
-
-msgid "Why Choose Us"
-msgstr "Why Choose Us"
-
-msgid "Security First"
-msgstr "Security First"
-
-msgid "Your data is encrypted and secured with enterprise-grade security protocols."
-msgstr "Your data is encrypted and secured with enterprise-grade security protocols."
-
-msgid "Lightning Fast"
-msgstr "Lightning Fast"
-
-msgid "Optimized performance ensures quick processing and instant results every time."
-msgstr "Optimized performance ensures quick processing and instant results every time."
-
 msgid "24/7 Support"
 msgstr "24/7 Support"
-
-msgid "Our dedicated support team is always ready to help you with any questions."
-msgstr "Our dedicated support team is always ready to help you with any questions."
-
-msgid "Experience"
-msgstr "Experience"
-
-msgid "Software Downloads"
-msgstr "Software Downloads"
-
-msgid "Active Users"
-msgstr "Active Users"
-
-msgid "What Our Users Say"
-msgstr "What Our Users Say"
-
-msgid "Jessica"
-msgstr "Jessica"
 
 msgid "5-year veteran"
 msgstr "5-year veteran"
 
-msgid "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
-msgstr "Fantastic app! My 5-year-old tablet time is now under control. Filtering limits was easy. No more fights over subscriptions."
-
-msgid "Lilian"
-msgstr "Lilian"
-
-msgid "Cooper"
-msgstr "Cooper"
-
-msgid "Product FAQs"
-msgstr "Product FAQs"
-
-msgid "PDFelement"
-msgstr "PDFelement"
-
-msgid "Best software PDF Edition in 2024"
-msgstr "Best software PDF Edition in 2024"
-
-msgid "Tip 1: 7 Days to Here to do PDF"
-msgstr "Tip 1: 7 Days to Here to do PDF"
-
-msgid "Tip 2: 6 Ways to Here to do PDF"
-msgstr "Tip 2: 6 Ways to Here to do PDF"
-
-msgid "How to Recover from a PDF to Increasing in times"
-msgstr "How to Recover from a PDF to Increasing in times"
-
-msgid "Top 5 to Try How to Reduce PDF Devices"
-msgstr "Top 5 to Try How to Reduce PDF Devices"
-
-msgid "WeiSeen"
-msgstr "WeiSeen"
-
-msgid "WeiSeen provides comprehensive solutions for device management and monitoring."
-msgstr "WeiSeen provides comprehensive solutions for device management and monitoring."
-
-msgid "Virtual GPS"
-msgstr "Virtual GPS"
-
-msgid "Virtual GPS allows you to simulate location and test location-based applications."
-msgstr "Virtual GPS allows you to simulate location and test location-based applications."
-
-msgid "Recover Everything: Photos&Data"
-msgstr "Recover Everything: Photos&Data"
-
-msgid "Recover your deleted files and data from your devices with ease."
-msgstr "Recover your deleted files and data from your devices with ease."
+msgid "Active Users"
+msgstr "Active Users"
 
 msgid "All in One & One for All"
 msgstr "All in One & One for All"
 
-msgid "Unlock all of your creative management with a one-time solution."
-msgstr "Unlock all of your creative management with a one-time solution."
-
-msgid "Product Center"
-msgstr "Product Center"
-
-msgid "Edit %s"
-msgstr "Edit %s"
-
-msgid "Pages:"
-msgstr "Pages:"
-
-msgid "Published on %s"
-msgstr "Published on %s"
-
-msgid "Posted on %s"
-msgstr "Posted on %s"
+msgid "Best software PDF Edition in 2024"
+msgstr "Best software PDF Edition in 2024"
 
 msgid "by %s"
 msgstr "by %s"
@@ -213,91 +44,229 @@ msgstr "by %s"
 msgid "Categories:"
 msgstr "Categories:"
 
-msgid "Tags:"
-msgstr "Tags:"
-
-msgid "Previous Post"
-msgstr "Previous Post"
-
-msgid "Next Post"
-msgstr "Next Post"
-
-msgid "Read More"
-msgstr "Read More"
-
-msgid "No posts found."
-msgstr "No posts found."
-
-msgid "Search Results for: %s"
-msgstr "Search Results for: %s"
-
-msgid "No results found for your search."
-msgstr "No results found for your search."
-
-msgid "Try searching again"
-msgstr "Try searching again"
-
-msgid "Search..."
-msgstr "Search..."
-
-msgid "Search for:"
-msgstr "Search for:"
-
-msgid "Page Not Found"
-msgstr "Page Not Found"
-
-msgid "The page you are looking for might have been removed or is temporarily unavailable."
-msgstr "The page you are looking for might have been removed or is temporarily unavailable."
-
-msgid "Go to Homepage"
-msgstr "Go to Homepage"
-
-msgid "Go Back"
-msgstr "Go Back"
-
-msgid "What can we help you find?"
-msgstr "What can we help you find?"
-
-msgid "One comment"
-msgstr "One comment"
-
-msgid "%1$s comment"
-msgid_plural "%1$s comments"
-msgstr[0] "%1$s comment"
-msgstr[1] "%1$s comments"
-
-msgid "Older Comments"
-msgstr "Older Comments"
-
-msgid "Newer Comments"
-msgstr "Newer Comments"
+msgid "Comment"
+msgstr "Comment"
 
 msgid "Comments are closed."
 msgstr "Comments are closed."
 
-msgid "Leave a Reply"
-msgstr "Leave a Reply"
+#: footer.php
+msgid "Company"
+msgstr "Company"
 
-msgid "Post Comment"
-msgstr "Post Comment"
+msgid "Contact Us"
+msgstr "Contact Us"
 
-msgid "Name"
-msgstr "Name"
+msgid "Cooper"
+msgstr "Cooper"
+
+msgid "Copyright &copy; %d %s. All rights reserved."
+msgstr "Copyright &copy; %d %s. All rights reserved."
+
+#: page.php
+msgid "Edit %s"
+msgstr "Edit %s"
 
 msgid "Email"
 msgstr "Email"
 
-msgid "Website"
-msgstr "Website"
+msgid "Experience"
+msgstr "Experience"
 
-msgid "Comment"
-msgstr "Comment"
+msgid "Facebook"
+msgstr "Facebook"
 
+msgid ""
+"Fantastic app! My 5-year-old tablet time is now under control. Filtering "
+"limits was easy. No more fights over subscriptions."
+msgstr ""
+"Fantastic app! My 5-year-old tablet time is now under control. Filtering "
+"limits was easy. No more fights over subscriptions."
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "FAQ Category"
+msgstr "FAQ Category"
+
+msgid "Follow Us"
+msgstr "Follow Us"
+
+msgid "Footer Menu"
+msgstr "Footer Menu"
+
+msgid "Footer Widget Area"
+msgstr "Footer Widget Area"
+
+msgid "Go Back"
+msgstr "Go Back"
+
+msgid "Go to Homepage"
+msgstr "Go to Homepage"
+
+msgid "Help Center"
+msgstr "Help Center"
+
+msgid "How to Recover from a PDF to Increasing in times"
+msgstr "How to Recover from a PDF to Increasing in times"
+
+msgid "Jessica"
+msgstr "Jessica"
+
+msgid "Learn More"
+msgstr "Learn More"
+
+msgid "Leave a Reply"
+msgstr "Leave a Reply"
+
+msgid "Lightning Fast"
+msgstr "Lightning Fast"
+
+msgid "Lilian"
+msgstr "Lilian"
+
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+msgid "Log In"
+msgstr "Log In"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Newer Comments"
+msgstr "Newer Comments"
+
+#: functions.php (Post types)
 msgid "News"
 msgstr "News"
 
+msgid "News Category"
+msgstr "News Category"
+
 msgid "News post type"
 msgstr "News post type"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "Next Post"
+msgstr "Next Post"
+
+#: archive.php
+msgid "No posts found."
+msgstr "No posts found."
+
+msgid "No results found for your search."
+msgstr "No results found for your search."
+
+msgid "Older Comments"
+msgstr "Older Comments"
+
+#: comments.php
+msgid "One comment"
+msgstr "One comment"
+
+msgid ""
+"Optimized performance ensures quick processing and instant results every "
+"time."
+msgstr ""
+"Optimized performance ensures quick processing and instant results every "
+"time."
+
+msgid ""
+"Our dedicated support team is always ready to help you with any questions."
+msgstr ""
+"Our dedicated support team is always ready to help you with any questions."
+
+msgid "Our Products"
+msgstr "Our Products"
+
+msgid "Page navigation"
+msgstr "Page navigation"
+
+#: 404.php
+msgid "Page Not Found"
+msgstr "Page Not Found"
+
+msgid "Pages:"
+msgstr "Pages:"
+
+msgid "PDFelement"
+msgstr "PDFelement"
+
+msgid "Post Comment"
+msgstr "Post Comment"
+
+#: single.php
+msgid "Posted on %s"
+msgstr "Posted on %s"
+
+msgid "Previous"
+msgstr "Previous"
+
+msgid "Previous Post"
+msgstr "Previous Post"
+
+#: functions.php
+msgid "Primary Menu"
+msgstr "Primary Menu"
+
+msgid "Primary Sidebar"
+msgstr "Primary Sidebar"
+
+msgid "Product Center"
+msgstr "Product Center"
+
+msgid "Product FAQs"
+msgstr "Product FAQs"
+
+msgid "Product post type"
+msgstr "Product post type"
+
+msgid "Products"
+msgstr "Products"
+
+msgid "Professional & Advanced features"
+msgstr "Professional & Advanced features"
+
+msgid "Published on %s"
+msgstr "Published on %s"
+
+msgid "Read More"
+msgstr "Read More"
+
+msgid "Recover Everything: Photos&Data"
+msgstr "Recover Everything: Photos&Data"
+
+msgid "Recover your deleted files and data from your devices with ease."
+msgstr "Recover your deleted files and data from your devices with ease."
+
+msgid "Search for:"
+msgstr "Search for:"
+
+#: search.php
+msgid "Search Results for: %s"
+msgstr "Search Results for: %s"
+
+#: searchform.php
+msgid "Search..."
+msgstr "Search..."
+
+msgid "Secondary Menu"
+msgstr "Secondary Menu"
+
+msgid "Secure cloud storage"
+msgstr "Secure cloud storage"
+
+msgid "Security First"
+msgstr "Security First"
+
+msgid "Shop"
+msgstr "Shop"
+
+msgid "Software Downloads"
+msgstr "Software Downloads"
 
 msgid "Support"
 msgstr "Support"
@@ -305,26 +274,93 @@ msgstr "Support"
 msgid "Support post type"
 msgstr "Support post type"
 
-msgid "Products"
-msgstr "Products"
+msgid "Tags:"
+msgstr "Tags:"
 
-msgid "Product post type"
-msgstr "Product post type"
+msgid ""
+"The page you are looking for might have been removed or is temporarily "
+"unavailable."
+msgstr ""
+"The page you are looking for might have been removed or is temporarily "
+"unavailable."
 
-msgid "FAQ Category"
-msgstr "FAQ Category"
+msgid "Tip 1: 7 Days to Here to do PDF"
+msgstr "Tip 1: 7 Days to Here to do PDF"
+
+msgid "Tip 2: 6 Ways to Here to do PDF"
+msgstr "Tip 2: 6 Ways to Here to do PDF"
+
+#: header.php
+msgid "Toggle navigation"
+msgstr "Toggle navigation"
+
+msgid "Top 5 to Try How to Reduce PDF Devices"
+msgstr "Top 5 to Try How to Reduce PDF Devices"
+
+msgid "Try free"
+msgstr "Try free"
+
+msgid "Try searching again"
+msgstr "Try searching again"
+
+msgid "Twitter"
+msgstr "Twitter"
+
+msgid "Unlock all of your creative management with a one-time solution."
+msgstr "Unlock all of your creative management with a one-time solution."
+
+#: index.php
+msgid "Up-to date AI Tool Professional, Advanced & Free"
+msgstr "Up-to date AI Tool Professional, Advanced & Free"
 
 msgid "User Guard"
 msgstr "User Guard"
 
-msgid "News Category"
-msgstr "News Category"
+msgid "Virtual GPS"
+msgstr "Virtual GPS"
 
-msgid "Page navigation"
-msgstr "Page navigation"
+msgid ""
+"Virtual GPS allows you to simulate location and test location-based "
+"applications."
+msgstr ""
+"Virtual GPS allows you to simulate location and test location-based "
+"applications."
 
-msgid "Previous"
-msgstr "Previous"
+msgid "Website"
+msgstr "Website"
 
-msgid "Next"
-msgstr "Next"
+msgid "WeiSeen"
+msgstr "WeiSeen"
+
+msgid ""
+"WeiSeen provides comprehensive solutions for device management and "
+"monitoring."
+msgstr ""
+"WeiSeen provides comprehensive solutions for device management and "
+"monitoring."
+
+msgid "What can we help you find?"
+msgstr "What can we help you find?"
+
+msgid "What Our Users Say"
+msgstr "What Our Users Say"
+
+msgid "Why Choose Us"
+msgstr "Why Choose Us"
+
+msgid ""
+"You encrypt the Android files you record (or use a user to use online). We "
+"can increase the Android files you work. Just look for all the tools to use "
+"include lot to use online."
+msgstr ""
+"You encrypt the Android files you record (or use a user to use online). We "
+"can increase the Android files you work. Just look for all the tools to use "
+"include lot to use online."
+
+msgid ""
+"Your data is encrypted and secured with enterprise-grade security protocols."
+msgstr ""
+"Your data is encrypted and secured with enterprise-grade security protocols."
+
+msgid "YouTube"
+msgstr "YouTube"

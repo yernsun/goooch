@@ -1,0 +1,352 @@
+# Goooch Theme Translation Template
+# Copyright (C) 2024 Goooch
+# This file is distributed under the same license as the Goooch package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Goooch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://goooch.com\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-12-09 12:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.9; php-8.3.28"
+
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] ""
+
+msgid "24/7 customer support"
+msgstr ""
+
+msgid "24/7 Support"
+msgstr ""
+
+msgid "5-year veteran"
+msgstr ""
+
+msgid "Active Users"
+msgstr ""
+
+msgid "All in One & One for All"
+msgstr ""
+
+msgid "Best software PDF Edition in 2024"
+msgstr ""
+
+msgid "by %s"
+msgstr ""
+
+msgid "Categories:"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php
+msgid "Company"
+msgstr ""
+
+msgid "Contact Us"
+msgstr ""
+
+msgid "Cooper"
+msgstr ""
+
+msgid "Copyright &copy; %d %s. All rights reserved."
+msgstr ""
+
+#: page.php
+msgid "Edit %s"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Experience"
+msgstr ""
+
+msgid "Facebook"
+msgstr ""
+
+msgid ""
+"Fantastic app! My 5-year-old tablet time is now under control. Filtering "
+"limits was easy. No more fights over subscriptions."
+msgstr ""
+
+msgid "FAQ"
+msgstr ""
+
+msgid "FAQ Category"
+msgstr ""
+
+msgid "Follow Us"
+msgstr ""
+
+msgid "Footer Menu"
+msgstr ""
+
+msgid "Footer Widget Area"
+msgstr ""
+
+msgid "Go Back"
+msgstr ""
+
+msgid "Go to Homepage"
+msgstr ""
+
+msgid "Help Center"
+msgstr ""
+
+msgid "How to Recover from a PDF to Increasing in times"
+msgstr ""
+
+msgid "Jessica"
+msgstr ""
+
+msgid "Learn More"
+msgstr ""
+
+msgid "Leave a Reply"
+msgstr ""
+
+msgid "Lightning Fast"
+msgstr ""
+
+msgid "Lilian"
+msgstr ""
+
+msgid "LinkedIn"
+msgstr ""
+
+msgid "Log In"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Newer Comments"
+msgstr ""
+
+#: functions.php (Post types)
+msgid "News"
+msgstr ""
+
+msgid "News Category"
+msgstr ""
+
+msgid "News post type"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Next Post"
+msgstr ""
+
+#: archive.php
+msgid "No posts found."
+msgstr ""
+
+msgid "No results found for your search."
+msgstr ""
+
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php
+msgid "One comment"
+msgstr ""
+
+msgid ""
+"Optimized performance ensures quick processing and instant results every "
+"time."
+msgstr ""
+
+msgid ""
+"Our dedicated support team is always ready to help you with any questions."
+msgstr ""
+
+msgid "Our Products"
+msgstr ""
+
+msgid "Page navigation"
+msgstr ""
+
+#: 404.php
+msgid "Page Not Found"
+msgstr ""
+
+msgid "Pages:"
+msgstr ""
+
+msgid "PDFelement"
+msgstr ""
+
+msgid "Post Comment"
+msgstr ""
+
+#: single.php
+msgid "Posted on %s"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Previous Post"
+msgstr ""
+
+#: functions.php
+msgid "Primary Menu"
+msgstr ""
+
+msgid "Primary Sidebar"
+msgstr ""
+
+msgid "Product Center"
+msgstr ""
+
+msgid "Product FAQs"
+msgstr ""
+
+msgid "Product post type"
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid "Professional & Advanced features"
+msgstr ""
+
+msgid "Published on %s"
+msgstr ""
+
+msgid "Read More"
+msgstr ""
+
+msgid "Recover Everything: Photos&Data"
+msgstr ""
+
+msgid "Recover your deleted files and data from your devices with ease."
+msgstr ""
+
+msgid "Search for:"
+msgstr ""
+
+#: search.php
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php
+msgid "Search..."
+msgstr ""
+
+msgid "Secondary Menu"
+msgstr ""
+
+msgid "Secure cloud storage"
+msgstr ""
+
+msgid "Security First"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Software Downloads"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Support post type"
+msgstr ""
+
+msgid "Tags:"
+msgstr ""
+
+msgid ""
+"The page you are looking for might have been removed or is temporarily "
+"unavailable."
+msgstr ""
+
+msgid "Tip 1: 7 Days to Here to do PDF"
+msgstr ""
+
+msgid "Tip 2: 6 Ways to Here to do PDF"
+msgstr ""
+
+#: header.php
+msgid "Toggle navigation"
+msgstr ""
+
+msgid "Top 5 to Try How to Reduce PDF Devices"
+msgstr ""
+
+msgid "Try free"
+msgstr ""
+
+msgid "Try searching again"
+msgstr ""
+
+msgid "Twitter"
+msgstr ""
+
+msgid "Unlock all of your creative management with a one-time solution."
+msgstr ""
+
+#: index.php
+msgid "Up-to date AI Tool Professional, Advanced & Free"
+msgstr ""
+
+msgid "User Guard"
+msgstr ""
+
+msgid "Virtual GPS"
+msgstr ""
+
+msgid ""
+"Virtual GPS allows you to simulate location and test location-based "
+"applications."
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "WeiSeen"
+msgstr ""
+
+msgid ""
+"WeiSeen provides comprehensive solutions for device management and "
+"monitoring."
+msgstr ""
+
+msgid "What can we help you find?"
+msgstr ""
+
+msgid "What Our Users Say"
+msgstr ""
+
+msgid "Why Choose Us"
+msgstr ""
+
+msgid ""
+"You encrypt the Android files you record (or use a user to use online). We "
+"can increase the Android files you work. Just look for all the tools to use "
+"include lot to use online."
+msgstr ""
+
+msgid ""
+"Your data is encrypted and secured with enterprise-grade security protocols."
+msgstr ""
+
+msgid "YouTube"
+msgstr ""

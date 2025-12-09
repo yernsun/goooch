@@ -227,14 +227,14 @@ get_header();
 		<div class="container">
 			<div class="row align-items-center mb-4">
 				<div class="col">
-					<div class="testimonial-nav">
+					<!-- <div class="testimonial-nav">
 						<button class="btn-testimonial-nav" type="button">
 							<i class="bi bi-chevron-left"></i>
 						</button>
 						<button class="btn-testimonial-nav ms-2" type="button">
 							<i class="bi bi-chevron-right"></i>
 						</button>
-					</div>
+					</div> -->
 				</div>
 			</div>
 
