@@ -108,7 +108,7 @@ h3 {
   color: var(--primary-color) !important;
 }
 
-.nav-link::after {
+/* .nav-link::after {
   content: '';
   position: absolute;
   bottom: 0;
@@ -121,12 +121,12 @@ h3 {
 
 .nav-link:hover::after {
   width: 100%;
-}
+} */
 
-.nav-item.dropdown:hover .dropdown-menu {
+/* .nav-item.dropdown:hover .dropdown-menu {
   display: block;
   animation: fadeIn 0.3s ease;
-}
+} */
 
 @keyframes fadeIn {
   from {
@@ -156,11 +156,11 @@ h3 {
   font-size: 0.95rem;
 }
 
-.dropdown-item:hover {
+/* .dropdown-item:hover {
   background-color: #f3f4f6;
   color: var(--primary-color);
   transform: translateX(5px);
-}
+} */
 
 .btn-primary {
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
@@ -510,6 +510,16 @@ h3 {
   line-height: 1.6;
   margin-bottom: 1.5rem;
   flex: 1;
+  height: 8rem;
+}
+
+.product-content {
+    /** 4 lines height max for more display ... */
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 

@@ -10,6 +10,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 define( 'GOOOCH_THEME_VERSION', '0.0.3' );
+if ( ! function_exists('pll_current_language') ) {
+    define('GOOOCH_POLYLANG_ENABLED', false);
+} else {
+    define('GOOOCH_POLYLANG_ENABLED', true);
+}
 require_once __DIR__. '/setup_demo_data.php';
 /**
  * Set up theme defaults and register support for various WordPress features.
@@ -352,7 +357,7 @@ add_action( 'init', function() {
  * @return void
  */
 function goooch_register_taxonomies() {
-	// FAQ Taxonomy for Support
+	// FAQ Taxonomy for Support, allow to access the list page
 	register_taxonomy(
 		'faq-category',
 		'support',
@@ -360,6 +365,7 @@ function goooch_register_taxonomies() {
 			'label'        => esc_html__( 'FAQ Category', 'goooch' ),
 			'rewrite'      => array( 'slug' => 'faq' ),
 			'hierarchical' => true,
+            'show_ui'      => true,
 		)
 	);
 
@@ -369,8 +375,17 @@ function goooch_register_taxonomies() {
 		'support',
 		array(
 			'label'        => esc_html__( 'User Guide', 'goooch' ),
-			'rewrite'      => array( 'slug' => 'user-guide' ),
+			'rewrite'      => array(
+                'slug' => 'user-guide',
+                'with_front' => false,
+                'hierarchical' => true
+            ),
 			'hierarchical' => true,
+            'public'            => true,
+            'publicly_queryable'=> true,
+            'show_in_nav_menus' => true,
+            'show_ui'           => true,
+            'show_admin_column' => true,
 		)
 	);
 
@@ -382,6 +397,11 @@ function goooch_register_taxonomies() {
 			'label'        => esc_html__( 'Contact', 'goooch' ),
 			'rewrite'      => array( 'slug' => 'contact' ),
 			'hierarchical' => true,
+            'public'            => true,
+            'publicly_queryable'=> true,
+            'show_in_nav_menus' => true,
+            'show_ui'           => true,
+            'show_admin_column' => true,
 		)
 	);
 
@@ -456,34 +476,135 @@ function goooch_get_supported_languages() {
         'it_IT' => 'Italiano',
         'pt_PT' => 'Português (Portugal)',
         'pt_BR' => 'Português (Brasil)',
-        'zh_CN' => '简体中文',
+        'zh' => '简体中文',
     );
 }
+
+// add_action('init', function () {
+
+//     $languages = goooch_get_supported_languages();
+//     $pattern = '(' . implode( '|', array_keys( $languages ) ) . ')';
+
+//     // 注册语言变量（lang）
+//     add_rewrite_tag('%lang%', $pattern );
+// // var_dump($pattern);die;
+//     // 通配规则： /{lang}/{any-path}
+//     add_rewrite_rule(
+//         '^' . $pattern . '/(.+)$',
+//         'index.php?lang=$matches[1]&goooch_path=$matches[2]',
+//         'top'
+//     );
+
+//     // 注册 path 变量
+//     add_rewrite_tag('%goooch_path%', '(.+)');
+// });
+
+// add_action('parse_request', function ($wp) {
+
+//     if (is_admin()) return;
+
+//     $lang = get_query_var('lang');
+//     $path = get_query_var('goooch_path');
+
+//     if (!$lang || !$path) return; // 不属于我们的自定义前缀
+
+//     // 验证语言是否合法
+//     if (!in_array($lang, goooch_languages(), true)) {
+//         return; // 非法语言前缀 → 让 WordPress 自己处理（可能404）
+//     }
+
+//     // ---- 1. 尝试作为 Page / Post 解析 ----
+//     $page = get_page_by_path($path, OBJECT, [
+//         'page', 'post', 'news', 'support'
+//     ]);
+//     if ($page) {
+//         $wp->query_vars['pagename'] = $path;
+//         return;
+//     }
+
+//     // ---- 2. 尝试所有 public post_type ----
+//     $types = get_post_types(['public' => true], 'names');
+    
+//     $post = get_page_by_path($path, OBJECT, $types);
+//     if ($post) {
+//         $wp->query_vars['post_type'] = $post->post_type;
+//         $wp->query_vars['name'] = $path;
+//         return;
+//     }
+
+//     // ---- 3. 尝试匹配 taxonomy term ----
+//     $taxonomies = get_taxonomies(['public' => true], 'names');
+
+//     foreach ($taxonomies as $tax) {
+//         $term = get_term_by('slug', $path, $tax);
+//         if ($term) {
+//             $wp->query_vars['taxonomy'] = $tax;
+//             $wp->query_vars['term'] = $path;
+//             return;
+//         }
+//     }
+
+//     // ---- 4. 都没有匹配，则保持 WP 默认行为（返回 404）----
+// });
 
 /**
  * Generate language selection dropdown, bootstrap styled
  *
  * @return string
  */
-function goooch_get_lang_dropdown() {
+function goooch_get_lang_dropdown_no_pl() {
     $languages = goooch_get_supported_languages();
-    $current_locale = determine_locale();
+    
+    // get current supoorted languages by wordpress
+    // $languages = array_intersect_key( $languages, get_available_languages() );
 
-    $dropdown = '<div class="dropdown">';
+
+    $current_locale = determine_locale();
+    
+
+    $dropdown = '<div class="dropdown-center">';
     $dropdown .= '<span class="dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">';
     $dropdown .= isset( $languages[ $current_locale ] ) ? esc_html( $languages[ $current_locale ] ) : esc_html__( 'Select Language', 'goooch' );
+
     $dropdown .= '</span>';
     $dropdown .= '<ul class="dropdown-menu" aria-labelledby="languageDropdown">';
+   
     foreach ( $languages as $locale => $language_name ) {
         $active_class = ( $locale === $current_locale ) ? ' active' : '';
         $dropdown .= sprintf(
             '<li><a class="dropdown-item%s" href="%s">%s</a></li>',
             esc_attr( $active_class ),
-            esc_url( add_query_arg( 'lang', $locale ) ),
+            esc_url( add_query_arg( 'lang', $locale, home_url( add_query_arg( array(), $GLOBALS['wp']->request ) ) ) ),
             esc_html( $language_name )
         );
     }
     
+    $dropdown .= '</ul>';
+    $dropdown .= '</div>';
+
+    return $dropdown;
+}
+
+function goooch_get_lang_dropdown_pl() {
+    $languages = $languages = pll_the_languages( [
+        'raw' => 1,
+    ] );
+    $dropdown = '<div class="dropdown-center">';
+    $dropdown .= '<span class="dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">';
+    $dropdown .= pll_current_language( 'name' );
+    $dropdown .= '</span>';
+    $dropdown .= '<ul class="dropdown-menu" aria-labelledby="languageDropdown">';
+    $current_locale = pll_current_language( 'slug' );
+    foreach ( $languages as $locale => $language ) {
+        $active_class = ( $locale === $current_locale ) ? ' active' : '';
+         
+        $dropdown .= sprintf(
+            '<li><a class="dropdown-item%s" href="%s">%s</a></li>',
+            esc_attr( $active_class ),
+            esc_url( $language['url'] ),
+            esc_html( $language['name'] )
+        );
+    }
     $dropdown .= '</ul>';
     $dropdown .= '</div>';
 
@@ -529,4 +650,93 @@ function goooch_setup_languages_on_activate() {
 
     // 标记已初始化
     update_option( 'goooch_languages_initialized', 1 );
+}
+
+
+/**
+ * 获取 product 列表：
+ * - 以默认语言的产品集合为基准
+ * - 当前语言有翻译就用翻译，没有就用默认语言
+ *
+ * 返回 WP_Query 对象（你直接循环就行）
+ */
+function goooch_get_products_with_language_fallback( $args = array() ) {
+    if ( ! function_exists( 'pll_default_language' ) ) {
+        // 没装 Polylang，正常查 product
+        $default_args = array(
+            'post_type'      => 'product',
+            'posts_per_page' => -1,
+        );
+        return new WP_Query( wp_parse_args( $args, $default_args ) );
+    }
+
+    $default_lang = pll_default_language();     // 例如 'en'
+    $current_lang = pll_current_language();     // 例如 'zh'
+
+    // 1. 先拿「默认语言」下的一组产品作为基准集合
+    $base_products = get_posts( array(
+        'post_type'      => 'product',
+        'posts_per_page' => -1,
+        'post_status'    => 'publish',
+        'fields'         => 'ids',
+        'lang'           => $default_lang,   // 只查默认语言
+        'suppress_filters' => false,
+    ) );
+
+    if ( empty( $base_products ) ) {
+        // 没有任何默认语言产品，直接按当前语言查
+        $fallback_args = array(
+            'post_type'      => 'product',
+            'posts_per_page' => -1,
+            'lang'           => $current_lang,
+        );
+        return new WP_Query( wp_parse_args( $args, $fallback_args ) );
+    }
+
+    // 2. 为当前语言构建「显示用的产品 ID 列表」
+    $display_ids = array();
+
+    foreach ( $base_products as $origin_id ) {
+
+        if ( $current_lang && $current_lang !== $default_lang ) {
+            // 尝试获取当前语言的翻译
+            $translated_id = pll_get_post( $origin_id, $current_lang );
+            if ( $translated_id ) {
+                $display_ids[] = $translated_id;
+                continue;
+            }
+        }
+
+        // 没有翻译 → 用默认语言的那条
+        $display_ids[] = $origin_id;
+    }
+
+    // 避免重复
+    $display_ids = array_unique( $display_ids );
+
+    // 3. 再根据这些 ID 做一次查询
+    //    注意：lang 设置为空串，避免 Polylang 再按当前语言过滤掉 fallback 的默认语言内容
+    $query_args = array(
+        'post_type'      => 'product',
+        'post__in'       => $display_ids,
+        'orderby'        => 'post__in',  // 保持顺序
+        'posts_per_page' => -1,
+        'lang'           => '',          // 所有语言，交由我们自己控制
+        'suppress_filters' => false,
+    );
+
+    return new WP_Query( wp_parse_args( $args, $query_args ) );
+}
+
+function goooch_get_products( $args = array() ) {
+    $posts = get_posts(
+        array(
+            'post_type'      => 'product',
+            'numberposts'    => -1,
+            'orderby'        => 'date',
+            'order'          => 'DESC',
+            'lang'           => '', // 获取所有语言的产品
+        )
+    );
+    return $posts;
 }

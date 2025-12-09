@@ -106,15 +106,16 @@ get_header();
 				<div class="carousel-inner">
 					<?php
 					// 获取产品列表
-					$products = get_posts(
+					$products = goooch_get_products(
 						array(
 							'post_type'      => 'product',
 							'numberposts'    => -1,
 							'orderby'        => 'date',
 							'order'          => 'DESC',
+                            'lang'           => '', // 获取所有语言的产品
 						)
-					);
-
+                    );
+                    
 					
                     // 使用实际产品数据
                     $chunks = array_chunk( $products, 3 );
@@ -127,20 +128,24 @@ get_header();
                                 <?php foreach ( $chunk as $product ) : ?>
                                     <div class="col-lg-4 col-md-6">
                                         <div class="card p-4">
-                                            <a href="<?php echo esc_url( get_permalink( $product->ID ) ); ?>" class="product-card-new">
-                                                <?php if ( has_post_thumbnail( $product->ID ) ) : ?>
-                                                    <div class="product-icon">
-                                                        <?php echo get_the_post_thumbnail( $product->ID, 'thumbnail' ); ?>
-                                                    </div>
-                                                <?php else : ?>
-                                                    <div class="product-icon">
-                                                        <i class="bi bi-box"></i>
-                                                        <b> <?php echo esc_html( $product->post_title ); ?> </b>
-                                                    </div>
-                                                <?php endif; ?>
-                                                <p class="product-description"><?php echo esc_html( $product->post_excerpt); ?></p>
-                                            
+                                            <a href="<?php echo esc_url( get_permalink( $product->ID ) ); ?>" class="d-block">
+                                                <h2 class=" mb-3 h6">
+                                                    <i class="bi bi-box"></i>
+                                                    <b><?php echo esc_html( $product->post_title ); ?> </b>
+                                                </h2>
+                                                <div class="product-description mb-2">
+                                                    <h6><?php echo esc_html( $product->post_excerpt); ?></h6>
+                                                    <!-- link more details -->
+                                                    <p class="product-content">
+                                                        <?php echo esc_html( wp_trim_words( wp_strip_all_tags( $product->post_content ), 300 ) ); ?>
+                                                    </p>
+                                                </div>
                                             </a>
+                                            <div>
+                                            <a href="<?php echo esc_url( get_permalink( $product->ID ) ); ?>" class="py-4 d-block">
+                                                    <?php esc_html_e( 'Learn More', 'goooch' ); ?> <i class="bi bi-arrow-right ms-1"></i>
+                                            </a>
+                                             </div>
                                             <img class="card-img-bottom" src="<?php echo esc_url( get_the_post_thumbnail_url( $product->ID, 'full' ) ); ?>" alt="Card image cap">
                                         </div>
                                     </div>

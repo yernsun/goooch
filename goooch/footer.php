@@ -32,7 +32,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<h4><?php esc_html_e( 'Products', 'goooch' ); ?></h4>
 					<div class="footer-menu">
 						<?php
-						$products = get_posts(
+						$products = goooch_get_products(
 							array(
 								'post_type'      => 'product',
 								'numberposts'    => 5,
